@@ -1,0 +1,5 @@
+model,metric_name,score,sample_size
+Content-Based Filtering,Precision@10,0.11,50
+Popularity Baseline,Precision@10,0.008,50
+Hybrid Recommendation (alpha=0.7),Precision@10,0.022,50
+K-Means Mood Clustering (k=4),Cluster Purity,0.0403,20000

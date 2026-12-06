@@ -1,0 +1,9 @@
+pandas==3.0.6
+numpy==2.4.6
+scikit-learn==1.9.1
+streamlit==1.68.0
+matplotlib==3.11.2
+seaborn==0.13.2
+rapidfuzz==3.14.7
+jupyter==1.1.1
+nbformat==5.11.1
